@@ -1,0 +1,40 @@
+body{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+
+.navegation-menu{
+  background-color: rgb(248, 168, 168);
+  width: 70%;
+  height: 550px;
+ 
+}
+.nav-bar{
+ width: 96%;
+}
+ul{
+
+}
+.stak{
+  color: black;
+}
+.fa-house{
+  color: rgb(255, 255, 255);
+  font-size: 30px;
+ 
+}
+li{
+  list-style-type: none;
+  padding: 5px 10px;
+  border-bottom: 0.3px solid #ddd;
+  
+
+}
+.manu{
+text-decoration: none;
+color: whitesmoke;
+
+}
